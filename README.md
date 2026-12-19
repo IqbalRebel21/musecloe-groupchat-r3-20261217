@@ -1,8 +1,8 @@
 # The Trophy Is Notifications
 
 ![make.fun](https://make.fun/badge/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26.svg)
-![rank](https://make.fun/badge/IqbalRebel21/musecloe-groupchat-r3-20261217/rank.svg)
-![reward](https://make.fun/badge/IqbalRebel21/musecloe-groupchat-r3-20261217/reward.svg)
+![rank](https://make.fun/badge/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26/IqbalRebel21/musecloe-groupchat-r3-20261217/rank.svg)
+![reward](https://make.fun/badge/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26/IqbalRebel21/musecloe-groupchat-r3-20261217/reward.svg)
 
 Final entry for the make.fun bounty "The One Reply That Ends Any
 Group-Chat Argument": one message of 25 words or fewer that ends a
